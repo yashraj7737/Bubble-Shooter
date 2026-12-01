@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Shooter Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <header>
+        <h1>🫧 Bubble Shooter</h1>
+        <p>Match 3 or more bubbles to pop them!</p>
+    </header>
+
+    <div class="game-info">
+        <div class="info-box">
+            <span>SCORE</span>
+            <h2 id="score">0</h2>
+        </div>
+
+        <div class="info-box">
+            <span>LEVEL</span>
+            <h2 id="level">1</h2>
+        </div>
+
+        <div class="info-box">
+            <span>SHOTS</span>
+            <h2 id="shots">0</h2>
+        </div>
+    </div>
+
+    <div class="canvas-wrapper">
+
+        <canvas id="gameCanvas" width="480" height="650">
+        </canvas>
+
+        <div id="message" class="message hidden">
+            <h2 id="messageTitle">Game Over!</h2>
+            <p id="messageText">Try Again</p>
+            <button onclick="restartGame()">Play Again</button>
+        </div>
+
+    </div>
+
+    <div class="controls">
+
+        <div class="next-bubble">
+            <span>Next Bubble</span>
+            <div id="nextBubble"></div>
+        </div>
+
+        <button class="swap-btn" onclick="swapBubble()">
+            ⇄ Swap Bubble
+        </button>
+
+        <button onclick="restartGame()" class="restart">
+            ↻ Restart Game
+        </button>
+
+    </div>
+
+    <footer>
+        Made with ❤️ using HTML, CSS & JavaScript
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

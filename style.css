@@ -1,0 +1,197 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #10152f, #25205a, #111827);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: white;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+    background: rgba(255,255,255,0.07);
+    padding: 22px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+}
+
+header h1 {
+    font-size: 30px;
+    color: #f0abfc;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.info-box {
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    border-radius: 12px;
+    flex: 1;
+}
+
+.info-box span {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #c4b5fd;
+}
+
+.info-box h2 {
+    margin-top: 5px;
+    color: #fff;
+}
+
+.canvas-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #101a3a;
+    border: 2px solid #6366f1;
+}
+
+canvas {
+    width: 100%;
+    height: auto;
+    display: block;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.message {
+    position: absolute;
+    inset: 0;
+    background: rgba(9, 12, 35, 0.92);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.message h2 {
+    color: #f0abfc;
+    font-size: 30px;
+}
+
+.message p {
+    color: #ddd6fe;
+}
+
+.message button,
+.restart,
+.swap-btn {
+    border: none;
+    padding: 12px 16px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.message button,
+.restart {
+    background: linear-gradient(135deg, #9333ea, #ec4899);
+}
+
+.swap-btn {
+    background: linear-gradient(135deg, #06b6d4, #6366f1);
+}
+
+.message button:hover,
+.restart:hover,
+.swap-btn:hover {
+    transform: scale(1.06);
+    box-shadow: 0 5px 20px rgba(147, 51, 234, 0.4);
+}
+
+.message button:active,
+.restart:active,
+.swap-btn:active {
+    transform: scale(0.95);
+}
+
+.hidden {
+    display: none;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+}
+
+.next-bubble {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ddd6fe;
+    font-size: 13px;
+}
+
+#nextBubble {
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 0 12px rgba(255,255,255,0.3);
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+@media(max-width: 450px) {
+    body {
+        padding: 10px;
+    }
+
+    .game-container {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .controls {
+        justify-content: center;
+    }
+
+    .swap-btn,
+    .restart {
+        padding: 11px 13px;
+        font-size: 12px;
+    }
+}
